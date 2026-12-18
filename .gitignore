@@ -1,0 +1,17 @@
+# Compiled Java class files
+*.class
+bin/
+out/
+
+# Runtime generated data
+data/
+
+# VS Code & IDE files
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS generated files
+.DS_Store
+Thumbs.db
